@@ -1,0 +1,6 @@
+data/
+*.csv
+*.gzip
+.DS_Store
+.venv/
+__pycache__/
