@@ -1,0 +1,9 @@
+status_group,loans,funded_musd,outstanding_principal_musd
+Charged Off,363309,5769.2,0.0
+Current,1031016,17225.4,11450.0
+Default,433,7.0,2.9
+Fully Paid,1499771,21382.7,0.0
+Grace Period,10028,179.6,114.5
+Issued,2062,32.9,32.9
+Late 16-30,2719,45.8,28.9
+Late 31-120,16154,277.5,186.0
