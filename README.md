@@ -1,5 +1,7 @@
 # RecoverIQ: Collections Portfolio Analytics
 
+**Live demo:** [recoveriq.streamlit.app](https://recoveriq.streamlit.app)
+
 **Which borrower segments drive charge-offs, and where should collections effort go first?**
 
 An end-to-end analytics project: 2.9 million Lending Club loans loaded into PostgreSQL, cleaned and modelled in SQL, and served through an interactive Streamlit dashboard with an opportunity simulator.
